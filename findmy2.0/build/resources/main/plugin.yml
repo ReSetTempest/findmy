@@ -1,0 +1,11 @@
+name: FindMy
+version: 1.21.1
+main: me.inorl.findmy.FindMy
+bootstrapper: me.inorl.findmy.bootstrap.HyperactiveBootstrapper
+api-version: "1.21"
+author: Inorl
+dependencies:
+  server:
+    ChestShop:
+      load: BEFORE
+      required: true
